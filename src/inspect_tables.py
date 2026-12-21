@@ -1,0 +1,10 @@
+import pandas as pd
+order_items = pd.read_csv("data/raw/olist_order_items_dataset.csv")
+#####order_items.info()
+print(order_items["order_id"].nunique())
+customer = pd.read_csv("data/raw/olist_customers_dataset.csv")
+print(customer.head())
+print(customer.shape)
+print(customer.columns)
+customer.info()
+print(customer[["customer_id","customer_unique_id"]].nunique())
